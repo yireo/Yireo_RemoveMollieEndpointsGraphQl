@@ -24,7 +24,9 @@ bin/magento module:enable Yireo_RemoveMollieEndpointsGraphQl Yireo_GraphQlSchema
 **Note that this heavily relies upon the module [Yireo_GraphQlSchemaManipulation](https://github.com/yireo/Yireo_GraphQlSchemaManipulation) which should installed and enabled, when using this module.**
 
 ### What is removed
-Within the GraphQL schema, every field (of a type, an input or an interface) is removed when:
+Within the GraphQL schema, every type, input, interface, enum and union whose name starts with `Mollie` (for instance `MollieStoreConfig` or `MollieTransactionInput`) is removed, so it no longer shows up via introspection. References to these types in `implements` and in unions are removed as well.
+
+Next, every field (of a type, an input or an interface) is removed when:
 
 - its name starts with `mollie` (for instance `molliePaymentMethods`, `mollieProcessTransaction` or `Cart.mollie_available_issuers`);
 - its type starts with `Mollie` (for instance `MolliePaymentMethodMeta`);
