@@ -24,6 +24,7 @@
         "Magento_GraphQl",
         "Magento_Store",
         "Magento_Theme",
+        "Mollie_Payment",
         "Yireo_GraphQlSchemaManipulation"
     ],
     "components": [],
