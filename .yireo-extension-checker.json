@@ -1,0 +1,5 @@
+{
+  "ignore": [
+    "mollie/magento2"
+  ]
+}

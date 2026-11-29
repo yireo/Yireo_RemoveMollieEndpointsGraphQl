@@ -8,6 +8,7 @@
         "yireo/magento2-graph-ql-schema-manipulation": "~0.0.3"
     },
     "require-dev": {
+        "ext-json": "*",
         "magento/module-graph-ql": "^100.4",
         "mollie/magento2": "^3.0",
         "phpunit/phpunit": "^10.5",
