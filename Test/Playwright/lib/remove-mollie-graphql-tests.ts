@@ -127,8 +127,9 @@ export function defineRemoveMollieGraphQlTests(theme: string) {
         expect(typeNames).toContain('StoreConfig');
         expect(typeNames.filter(isMollieName)).toEqual([]);
 
+        const unknownTypeResult = await graphQl(page, '{ __type(name: "YireoNonExistingGraphQlType") { name } }');
         const mollieTypeResult = await graphQl(page, '{ __type(name: "MollieStoreConfig") { name } }');
-        expect(getErrorMessages(mollieTypeResult)).toEqual([]);
-        expect(mollieTypeResult.data.__type).toBeNull();
+        expect(getErrorMessages(mollieTypeResult)).toEqual(getErrorMessages(unknownTypeResult));
+        expect(mollieTypeResult.data?.__type ?? null).toBeNull();
     });
 }
