@@ -1,6 +1,6 @@
 {
     "name": "yireo/magento2-remove-mollie-endpoints-graph-ql",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Magento 2 module to remove the GraphQL endpoints that are added by the Mollie Payment extension",
     "type": "magento2-module",
     "require": {
